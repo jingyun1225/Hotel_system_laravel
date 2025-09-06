@@ -1,0 +1,38 @@
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.form-title {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.room-form .form-group {
+    margin-bottom: 15px;
+}
+
+.room-form input[type="text"],
+.room-form input[type="number"],
+.room-form input[type="file"],
+.room-form select,
+.room-form textarea {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.room-form .error-msg {
+    color: red;
+    font-size: 0.9em;
+}
+
+.room-form .submit-btn {
+    padding: 10px 20px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

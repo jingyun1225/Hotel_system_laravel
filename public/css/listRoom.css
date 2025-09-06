@@ -1,0 +1,26 @@
+.status-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.room-img {
+    object-fit: cover;
+    height: 80px;
+    width: 80px;
+    border-radius: 6px;
+}
+
+.pagination .page-link {
+    color: #6c757d; /* 默认文字颜色 */
+    border-radius: 6px;
+    margin: 0 3px;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #ff9966; /* 你喜欢的主色 */
+    border-color: #ff9966;
+    color: white;
+}
